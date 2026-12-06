@@ -1,0 +1,8 @@
+class Main {
+    public static void main(String[] args) {
+        System.out.println("Name: Bhagyashree");
+        System.out.println("Branch: ISE");
+        System.out.println("College: MITE");
+        System.out.println("Hobby: Reading books");
+    }
+}
