@@ -1,0 +1,9 @@
+class Main {
+    public static void main(String[] args) {
+        int age = 19;
+        String name = "Bhagyashree";
+
+        System.out.println(name);
+        System.out.println(age);
+    }
+}
