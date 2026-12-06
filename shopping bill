@@ -1,0 +1,10 @@
+class Main {
+    public static void main(String[] args) {
+        int price = 100;
+        int quantity = 5;
+
+        int total = price * quantity;
+
+        System.out.println("Total bill = " + total);
+    }
+}
