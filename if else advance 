@@ -1,0 +1,79 @@
+class Main {
+    public static void main(String[] args) {
+        int a = 10, b = 20, c = 30;
+
+        if (a >= b && a >= c) {
+            System.out.println(a);
+        } else if (b >= a && b >= c) {
+            System.out.println(b);
+        } else {
+            System.out.println(c);
+        }
+    }
+}
+
+grade calculator 
+ 
+class Main {
+    public static void main(String[] args) {
+        int marks = 85;
+
+        if (marks >= 90) {
+            System.out.println("A Grade");
+        } else if (marks >= 75) {
+            System.out.println("B Grade");
+        } else if (marks >= 60) {
+            System.out.println("C Grade");
+        } else if (marks >= 35) {
+            System.out.println("D Grade");
+        } else {
+            System.out.println("Fail");
+        }
+    }
+}
+
+
+divisibility 5 nd 11
+
+class Main {
+    public static void main(String[] args) {
+        int n = 55;
+
+        if (n % 5 == 0 && n % 11 == 0) {
+            System.out.println("Divisible by 5 and 11");
+        } else {
+            System.out.println("Not divisible by both");
+        }
+    }
+}
+
+voting eligibility 
+
+class Main {
+    public static void main(String[] args) {
+        int age = 20;
+
+        if (age >= 18) {
+            System.out.println("Eligible");
+        } else {
+            System.out.println("Not eligible");
+        }
+    }
+}
+
+simple login checker
+
+
+class Main {
+    public static void main(String[] args) {
+        String username = "admin";
+        String password = "1234";
+
+        if (username.equals("admin") &&
+            password.equals("1234")) {
+            System.out.println("Login successful");
+        } else {
+            System.out.println("Invalid login");
+        }
+    }
+}
